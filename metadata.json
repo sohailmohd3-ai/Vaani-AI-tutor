@@ -1,0 +1,6 @@
+{
+  "name": "Vaani — Interactive English Speech Tutor",
+  "description": "Practice natural spoken English from Hindi, Hinglish, or regional languages with real-time speech coaching, natural rewrites, and shadowing audio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
